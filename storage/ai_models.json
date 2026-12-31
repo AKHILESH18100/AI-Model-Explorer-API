@@ -1,0 +1,173 @@
+[
+    {
+        "model_id": 101,
+        "name": "Atlas Chat",
+        "provider": "Northstar Labs",
+        "task": "text-generation",
+        "parameters_b": 7,
+        "supports_local": true,
+        "context_window": 8192
+    },
+    {
+        "model_id": 102,
+        "name": "Atlas Mini",
+        "provider": "Northstar Labs",
+        "task": "text-generation",
+        "parameters_b": 3,
+        "supports_local": true,
+        "context_window": 4096
+    },
+    {
+        "model_id": 103,
+        "name": "Atlas Pro",
+        "provider": "Northstar Labs",
+        "task": "text-generation",
+        "parameters_b": 70,
+        "supports_local": false,
+        "context_window": 65536
+    },
+    {
+        "model_id": 104,
+        "name": "Nova Embed",
+        "provider": "Orion AI",
+        "task": "embedding",
+        "parameters_b": 0.6,
+        "supports_local": true,
+        "context_window": 8192
+    },
+    {
+        "model_id": 105,
+        "name": "Nova Search",
+        "provider": "Orion AI",
+        "task": "embedding",
+        "parameters_b": 1.5,
+        "supports_local": true,
+        "context_window": 16384
+    },
+    {
+        "model_id": 106,
+        "name": "Nova Vision",
+        "provider": "Orion AI",
+        "task": "image-understanding",
+        "parameters_b": 8,
+        "supports_local": true,
+        "context_window": 8192
+    },
+    {
+        "model_id": 107,
+        "name": "Cedar Code",
+        "provider": "Cedar Research",
+        "task": "code-generation",
+        "parameters_b": 14,
+        "supports_local": true,
+        "context_window": 32768
+    },
+    {
+        "model_id": 108,
+        "name": "Cedar Code Lite",
+        "provider": "Cedar Research",
+        "task": "code-generation",
+        "parameters_b": 3,
+        "supports_local": true,
+        "context_window": 8192
+    },
+    {
+        "model_id": 109,
+        "name": "Cedar Chat",
+        "provider": "Cedar Research",
+        "task": "text-generation",
+        "parameters_b": 13,
+        "supports_local": true,
+        "context_window": 16384
+    },
+    {
+        "model_id": 110,
+        "name": "Echo Speech",
+        "provider": "Horizon AI",
+        "task": "speech-recognition",
+        "parameters_b": 1.2,
+        "supports_local": true,
+        "context_window": 4096
+    },
+    {
+        "model_id": 111,
+        "name": "Echo Vision",
+        "provider": "Horizon AI",
+        "task": "image-understanding",
+        "parameters_b": 32,
+        "supports_local": false,
+        "context_window": 32768
+    },
+    {
+        "model_id": 112,
+        "name": "Echo Chat",
+        "provider": "Horizon AI",
+        "task": "text-generation",
+        "parameters_b": 40,
+        "supports_local": false,
+        "context_window": 65536
+    },
+    {
+        "model_id": 113,
+        "name": "Atlas Embed",
+        "provider": "Northstar Labs",
+        "task": "embedding",
+        "parameters_b": 0.8,
+        "supports_local": true,
+        "context_window": 8192
+    },
+    {
+        "model_id": 114,
+        "name": "Nova Code",
+        "provider": "Orion AI",
+        "task": "code-generation",
+        "parameters_b": 22,
+        "supports_local": false,
+        "context_window": 32768
+    },
+    {
+        "model_id": 115,
+        "name": "Cedar Voice",
+        "provider": "Cedar Research",
+        "task": "speech-recognition",
+        "parameters_b": 2,
+        "supports_local": true,
+        "context_window": 4096
+    },
+    {
+        "model_id": 116,
+        "name": "Nova Chat",
+        "provider": "Orion AI",
+        "task": "text-generation",
+        "parameters_b": 9,
+        "supports_local": true,
+        "context_window": 16384
+    },
+    {
+        "model_id": 117,
+        "name": "Claude code",
+        "provider": "Anthropic",
+        "task": "write code",
+        "parameters_b": 10.0,
+        "supports_local": true,
+        "context_window": 4096
+    },
+    {
+        "model_id": 118,
+        "name": "Claude code",
+        "provider": "Anthropic",
+        "task": "write code",
+        "parameters_b": 10.0,
+        "supports_local": true,
+        "context_window": 4096
+    },
+    {
+        "model_id": 119,
+        "name": "Code Agent",
+        "provider": "Deepseek",
+        "task": "write code",
+        "parameters_b": 10.0,
+        "supports_local": true,
+        "context_window": 4096
+    }
+]
