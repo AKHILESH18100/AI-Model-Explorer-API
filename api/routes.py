@@ -1,7 +1,7 @@
-from fastapi import APIRouter, Path, HTTPException, Query
+from fastapi import APIRouter, Path, HTTPException, Query,Depends
 from fastapi.responses import JSONResponse
 from typing import Optional
-
+from security.authentication import verify_api_key
 from schemas.models import AIModel, AIModelUpdate
 from storage.database import load_data, save_data
 
@@ -103,7 +103,7 @@ def sort_models(
         reverse=order == "desc"
     )
 
-@router.post('/create')
+@router.post('/create', dependencies=[Depends(verify_api_key)])
 def add_models(aimodel:AIModel):
     data = load_data()
 
@@ -118,7 +118,7 @@ def add_models(aimodel:AIModel):
     return JSONResponse(status_code=201,content={'message':'Model added successfully'})
 
 #update full model data 
-@router.put('/models/{model_id}')
+@router.put('/models/{model_id}', dependencies=[Depends(verify_api_key)])
 def update_model(model_id:int,aimodel:AIModel):
     data = load_data()
     for index,model in enumerate(data):
@@ -139,7 +139,7 @@ def update_model(model_id:int,aimodel:AIModel):
     raise HTTPException(status_code=404,detail='Model does not exist')     
 
 # update model partially 
-@router.patch('/models/{model_id}')
+@router.patch('/models/{model_id}', dependencies=[Depends(verify_api_key)])
 def update(model_id:int,aimodelupdate:AIModelUpdate):
     data = load_data()
     for model in data:
@@ -153,7 +153,10 @@ def update(model_id:int,aimodelupdate:AIModelUpdate):
 
 
 # delete model
-@router.delete('/models/{model_id}')
+@router.delete(
+    '/models/{model_id}',
+    dependencies=[Depends(verify_api_key)]
+)
 def delete_model(model_id:int):
     data = load_data()
     for index,model in enumerate(data):
