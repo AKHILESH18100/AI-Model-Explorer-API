@@ -2,6 +2,14 @@
 
 A beginner-friendly REST API for exploring and managing a catalog of AI models. Built with FastAPI and Pydantic, the project implements CRUD operations, searching, filtering, sorting, request validation, and JSON-based persistence.
 
+## Live Deployment
+
+The AI Model Explorer API is deployed on Render.
+
+- Live API: https://ai-model-explorer-api.onrender.com/
+- Swagger UI: https://ai-model-explorer-api.onrender.com/docs
+- ReDoc: https://ai-model-explorer-api.onrender.com/redoc
+
 ## Features
 
 - Create, retrieve, replace, partially update, and delete AI model records.
@@ -11,6 +19,7 @@ A beginner-friendly REST API for exploring and managing a catalog of AI models. 
 - Count the total number of records.
 - Validate inputs and return meaningful HTTP status codes.
 - Explore and test the API through interactive Swagger UI.
+
 
 ## Tech Stack
 
